@@ -1,0 +1,65 @@
+<<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Galería de Superhéroes</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Galería de Superhéroes</h1>
+      <p>Explorá, agregá y gestioná tu colección</p>
+    </header>
+
+    <main>
+      <!-- Buscador -->
+      <section id="seccion-busqueda">
+        <input
+          type="text"
+          id="input-buscar"
+          placeholder="Buscar por nombre..."
+        />
+        <button id="btn-buscar">Buscar</button>
+        <button id="btn-limpiar">Limpiar</button>
+      </section>
+
+      <!-- Botón ver todos -->
+      <section id="seccion-ver">
+        <button id="btn-cargar">Ver todos los personajes</button>
+        <span id="contador"></span>
+      </section>
+
+      <!-- Formulario agregar -->
+      <section id="seccion-formulario">
+        <h2>Agregar personaje</h2>
+        <div id="form-contenedor">
+          <label for="input-nombre">Nombre:</label>
+          <input
+            type="text"
+            id="input-nombre"
+            placeholder="Nombre del personaje"
+          />
+
+          <label for="input-imagen">URL de imagen:</label>
+          <input type="url" id="input-imagen" placeholder="https://..." />
+
+          <button id="btn-agregar">Agregar</button>
+          <p id="alerta-form"></p>
+        </div>
+      </section>
+
+      <!-- Cards -->
+      <section id="seccion-cards">
+        <p id="sin-resultados" class="oculto">No se encontraron personajes.</p>
+        <div id="row-container"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Práctica DOM — Instituto Politécnico Formosa</p>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
