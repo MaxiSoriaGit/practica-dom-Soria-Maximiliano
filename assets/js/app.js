@@ -1,5 +1,5 @@
 // ============================================================
-// FUNCIÓN FILTRAR PERSONAJES
+// FUNCIÓN FILTRAR PERSONAJES:
 // Toma el texto del input, lo convierte a minúsculas y filtra
 // listaPersonajes buscando coincidencias en el nombre.
 // Si el campo está vacío, muestra todos los personajes.
@@ -40,4 +40,3 @@ btnLimpiar.addEventListener('click', () => {
     renderizarPersonajes(listaPersonajes);
 });
 
-// feature/formulario: formulario de alta y eliminacion implementados
