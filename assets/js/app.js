@@ -1,5 +1,5 @@
 // ============================================================
-// REFERENCIAS AL DOM
+// REFERENCIAS AL DOM aca,
 // Guardamos cada elemento en una variable para no tener que
 // buscarlo en el DOM cada vez que lo necesitamos.
 // ============================================================
