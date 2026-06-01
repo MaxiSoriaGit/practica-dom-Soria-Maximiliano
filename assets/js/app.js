@@ -39,3 +39,5 @@ btnLimpiar.addEventListener('click', () => {
     inputBuscar.value = "";
     renderizarPersonajes(listaPersonajes);
 });
+
+// feature/formulario: formulario de alta y eliminacion implementados
