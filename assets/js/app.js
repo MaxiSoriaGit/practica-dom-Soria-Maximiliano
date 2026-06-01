@@ -154,3 +154,5 @@ rowContainer.addEventListener('click', (e) => {
         }
     }
 });
+
+// feature/formulario: formulario de alta y eliminacion implementados
